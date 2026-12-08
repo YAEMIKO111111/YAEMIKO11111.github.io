@@ -1,0 +1,19 @@
+test_changed_evidence_and_unlisted_file (test_handoff.HandoffTests.test_changed_evidence_and_unlisted_file) ... ok
+test_end_to_end_and_pin (test_handoff.HandoffTests.test_end_to_end_and_pin) ... ok
+test_cap_and_tie_break (test_mraf.MRAFTests.test_cap_and_tie_break) ... ok
+test_disclosure_refuses_missing_evidence (test_mraf.MRAFTests.test_disclosure_refuses_missing_evidence) ... ok
+test_duplicate_fields_and_nontext_disclosure_rejected (test_mraf.MRAFTests.test_duplicate_fields_and_nontext_disclosure_rejected) ... ok
+test_duplicate_match_id_blocked (test_mraf.MRAFTests.test_duplicate_match_id_blocked) ... ok
+test_explicit_handoff_pin_and_extra_markers (test_mraf.MRAFTests.test_explicit_handoff_pin_and_extra_markers) ... ok
+test_held_out_points_do_not_change_fit (test_mraf.MRAFTests.test_held_out_points_do_not_change_fit) ... ok
+test_prediction_and_evaluation_have_known_bounds (test_mraf.MRAFTests.test_prediction_and_evaluation_have_known_bounds) ... ok
+test_stale_input_blocked (test_mraf.MRAFTests.test_stale_input_blocked) ... ok
+test_tampered_result_and_fake_approval_blocked (test_mraf.MRAFTests.test_tampered_result_and_fake_approval_blocked) ... ok
+test_three_end_to_end_and_immutable_output (test_mraf.MRAFTests.test_three_end_to_end_and_immutable_output) ... ok
+test_wrong_units_and_missing_values (test_mraf.MRAFTests.test_wrong_units_and_missing_values) ... ok
+test_all_seven_role_configs_resolve_with_read_only_contract (test_roles.RoleTests.test_all_seven_role_configs_resolve_with_read_only_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.219s
+
+OK

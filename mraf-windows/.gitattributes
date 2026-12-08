@@ -1,0 +1,4 @@
+# Receipts authenticate bytes: checkout must not convert the original LF endings.
+docs/** -text
+research/raw/** -text
+evidence/** -text

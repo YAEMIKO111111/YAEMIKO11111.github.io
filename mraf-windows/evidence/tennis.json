@@ -1,0 +1,19 @@
+{
+  "case": "tennis",
+  "data": "synthetic",
+  "environment": "3.12.16",
+  "input_sha256": "42ce0a98947c8cddf3c2f7003e4325b1341703fc61cfa535097188958a165cee",
+  "metrics": {
+    "baseline_brier": "1/4",
+    "brier": "133061/817960",
+    "p_next_1": {
+      "0": "5/26",
+      "1": "8/11"
+    },
+    "test_points": 40
+  },
+  "reproduce": "python3 mraf_cli.py run tennis --out CANDIDATE.json",
+  "runner_sha256": "8ae55303fecdaef6827f0449970a4d3576864c2f9f77e44b8d2746ab945f241c",
+  "schema": 1,
+  "state": "candidate"
+}

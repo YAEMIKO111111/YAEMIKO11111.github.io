@@ -1,0 +1,21 @@
+{
+  "cases": [
+    "tourism",
+    "tennis",
+    "evaluation"
+  ],
+  "files": {
+    "candidates/evaluation.json": "794a5a1a46ee84f94d159bedb150ee6cb9e5cfc311be8e6c4385728f72674f12",
+    "candidates/tennis.json": "8b2384c4f4de8576d83ccc813593dbff39b6819214f0bdb5bf91fbe959e7368e",
+    "candidates/tourism.json": "435005bca240d3eec06e8875ec1367d2b5ddf58939b24a136ebfb3744c79214c",
+    "cli_snapshot.py": "f98fd3b14f84f96c2f2dc8693ae2b63f9113b16ccee0ee5818712f877d81279c",
+    "inputs/evaluation.csv": "403429a0ad6dfc6b053f37bffa69d99534a105b815ad2041104264878b0652c5",
+    "inputs/tennis.csv": "42ce0a98947c8cddf3c2f7003e4325b1341703fc61cfa535097188958a165cee",
+    "inputs/tourism.csv": "8d8ffa08ad252a6f91aa19d3f07d823239e054f74e8f97d802a4ef0a7ef42d35",
+    "reviews/evaluation.json": "62f581f27c173d81a23a8ef5b0c78d6a932eea9510e34d020deba659a9bbf5be",
+    "reviews/tennis.json": "78ccd531531707ce441c38b25d6363a51444d9ddac228f5af99f40ff1e9702d5",
+    "reviews/tourism.json": "7d9aebea4e2314491aa5c92e44f225babc0fcd83cafc8a56ccdc5f4c5698c92a"
+  },
+  "schema": 1,
+  "status": "training_candidate"
+}
