@@ -1,0 +1,7 @@
+{
+  "candidate_sha256": "435005bca240d3eec06e8875ec1367d2b5ddf58939b24a136ebfb3744c79214c",
+  "case": "tourism",
+  "decision": "recommend_pass",
+  "human_approval": "not_recorded",
+  "limitations": "programmatic cross-check, not independent human review"
+}

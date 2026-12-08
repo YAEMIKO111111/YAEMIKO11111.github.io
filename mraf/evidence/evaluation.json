@@ -1,0 +1,54 @@
+{
+  "case": "evaluation",
+  "data": "synthetic",
+  "environment": "3.12.16",
+  "input_sha256": "403429a0ad6dfc6b053f37bffa69d99534a105b815ad2041104264878b0652c5",
+  "metrics": {
+    "1/5": [
+      [
+        "C",
+        "4/5"
+      ],
+      [
+        "B",
+        "26/45"
+      ],
+      [
+        "A",
+        "1/5"
+      ]
+    ],
+    "3/5": [
+      [
+        "B",
+        "28/45"
+      ],
+      [
+        "A",
+        "3/5"
+      ],
+      [
+        "C",
+        "2/5"
+      ]
+    ],
+    "4/5": [
+      [
+        "A",
+        "4/5"
+      ],
+      [
+        "B",
+        "29/45"
+      ],
+      [
+        "C",
+        "1/5"
+      ]
+    ]
+  },
+  "reproduce": "python3 mraf_cli.py run evaluation --out CANDIDATE.json",
+  "runner_sha256": "8ae55303fecdaef6827f0449970a4d3576864c2f9f77e44b8d2746ab945f241c",
+  "schema": 1,
+  "state": "candidate"
+}

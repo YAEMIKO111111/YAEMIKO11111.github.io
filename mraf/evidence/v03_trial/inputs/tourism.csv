@@ -1,0 +1,4 @@
+scenario,capacity_people_per_day,revenue_usd_per_person,quadratic_usd_per_person_squared,baseline_people_per_day
+baseline,1000,18,0.02,600
+tight,350,18,0.02,300
+high_marginal,1000,20,0.02,600
